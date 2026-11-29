@@ -32,4 +32,4 @@ jobs:
           LANGCHAIN_API_KEY: ${{ secrets.LANGCHAIN_API_KEY }}
           LANGCHAIN_PROJECT: "banking-rag-qa-ci"
         run: |
-          pytest test_rag_evaluation.py -v
+          python -m pytest test_rag_evaluation.py -v
